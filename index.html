@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nova Fits</title>
+</head>
+<body>
+
+    <h>Your best fashion store online.</p>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+    <title>Nova Fits</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+            text-align: center;
+        }
+
+        header {
+            background-color: black;
+            color: white;
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 10px 0;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .product {
+            background: white;
+            display: inline-block;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 10px;
+            width: 200px;
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        button {
+            background: black;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin-top: 10px;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #333;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Nova Fits 👕</h1>
+    <p>Modern fashion for everyone</p>
+</header>
+
+<div class="container">
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="T-shirt">
+        <h3>Classic T-Shirt</h3>
+        <p>KES 800</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Hoodie">
+        <h3>Black Hoodie</h3>
+        <p>KES 1500</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+    <title>Nova Fits</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f5f5f5;
+            text-align: center;
+        }
+
+        header {
+            background: black;
+            color: white;
+            padding: 20px;
+        }
+
+        .cart {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .product {
+            background: white;
+            display: inline-block;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 10px;
+            width: 200px;
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        button {
+            background: black;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nova Fits 👕</h1>
+    <p>Modern fashion for everyone</p>
+</header>
+
+<div class="cart">
+    🛒 Cart: <span id="cart-count">0</span>
+</div>
+
+<div class="container">
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200">
+        <h3>T-Shirt</h3>
+        <p>KES 800</p>
+        <button onclick="addToCart()">Buy Now</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/200">
+        <h3>Hoodie</h3>
+        <p>KES 1500</p>
+        <button onclick="addToCart()">Buy Now</button>
+    </div>
+
+</div>
+
+<script>
+    let cart = 0;
+
+    function addToCart() {
+        cart = cart + 1;
+        document.getElementById("cart-count").innerText = cart;
+    }
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+    <title>Nova Fits</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f5f5f5;
+            text-align: center;
+        }
+
+        header {
+            background: black;
+            color: white;
+            padding: 20px;
+        }
+
+        .cart {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .section {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .product {
+            background: white;
+            display: inline-block;
+            margin: 10px;
+            padding: 15px;
+            border-radius: 10px;
+            width: 200px;
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        button {
+            background: black;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nova Fits 👕</h1>
+    <p>Modern Fashion for Everyone</p>
+</header>
+
+<div class="cart">
+    🛒 Cart: <span id="cart-count">0</span>
+</div>
+
+<!-- WOMEN SECTION -->
+<div class="section">👗 Women Collection</div>
+
+<div class="container">
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+        <h3>Crop Top</h3>
+        <p>KES 800</p>
+        <button onclick="addToCart()">Buy Now</button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+        <h3>Elegant Dress</h3>
+        <p>KES 1500</p>
+        <button onclick="addToCart()">Buy Now</button>
+    </div>
+
+</div>
+
+<!-- KIDS SECTION -->
+<div class="section">🧒 Kids Collection</div>
+
+<div class="container">
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf">
+        <h3>Kids T-Shirt Set</h3>
+        <p>KES 600</p>
+        <button onclick="addToCart()">Buy Now</button>
+    </div>
+
+    <div class="product">
+        <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6">
+        <h3>Kids Hoodie</h3>
+        <p>KES 900</p>
+        <button onclick="addToCart()">Buy Now</button>
+    </div>
+
+</div>
+
+<script>
+    let cart = 0;
+
+    function addToCart() {
+        cart++;
+        document.getElementById("cart-count").innerText = cart;
+    }
+</script>
+
+</body>
+</html>
